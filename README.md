@@ -11,7 +11,7 @@ O protocolo articula a **vigilância epidemiológica tradicional** e a **vigilâ
 
 | # | Módulo | Para que serve |
 |---|---|---|
-| — | Início | A proposta em uma página e o mapa dos módulos |
+| — | Início | A proposta em uma página; o protocolo em um mapa mental interativo, com explicação de cada etapa e atalho para o módulo correspondente; o mapa dos módulos |
 | 01 | Fundamentos | Três tradições, definição e dimensões da IT, duas vigilâncias, compromissos, transversalidade e os quatro eixos, com as figuras do protocolo |
 | 02 | Método | Compromissos, regras de ouro, quatro produtos, os dois instrumentos (INS e PVI), regras de separação e um teste de escolha do instrumento |
 | 03 | Ciclo | As cinco fases com pergunta-guia, passos, sinal de alerta, erros a evitar e checklist; os seis ritmos |
@@ -50,6 +50,7 @@ A aplicação funciona em celular, tablet e computador. Cada módulo tem endere�
 index.html                 páginas e estrutura
 assets/css/style.css       identidade visual (série PICAPS) e layout responsivo
 assets/js/app.js           conteúdo do protocolo e lógica das ferramentas
+assets/js/mapa.js          mapa mental da página Início (conteúdo das janelas em N; fases lidas de PHASES)
 assets/fonts/              Barlow e Barlow Condensed (SIL Open Font License)
 assets/img/figs/           figuras do protocolo
 docs/                      os três documentos de referência em PDF e Word

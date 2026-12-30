@@ -9,8 +9,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B2342'/%3E%3Cpath d='M6 21 L12 9 L20 11 L26 19 L18 25Z' fill='%232A5D93' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round'/%3E%3Ccircle cx='12' cy='9' r='2.6' fill='%235BBE73'/%3E%3Ccircle cx='26' cy='19' r='2.2' fill='%23fff'/%3E%3Ccircle cx='18' cy='25' r='2.2' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/sourceserif4-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=3.0.0">
-<script src="assets/js/app.js?v=3.0.0" defer></script>
+<link rel="stylesheet" href="assets/css/style.css?v=3.1.0">
+<script src="assets/js/app.js?v=3.1.0" defer></script>
+<script src="assets/js/mapa.js?v=3.1.0" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Pular para o conteúdo</a>
@@ -44,6 +45,7 @@
           <div class="hero-cta">
             <a class="btn primary lg" href="#fundamentos" data-go="fundamentos">Começar pelos fundamentos</a>
             <a class="btn light lg" href="#ciclo" data-go="ciclo">Ir para o ciclo</a>
+            <button class="btn light lg" type="button" id="toMap">Ver o mapa do protocolo</button>
           </div>
         </div>
       </div>
@@ -63,6 +65,27 @@
           <p class="lead">A vigilância tradicional produz dados padronizados, comparáveis e com força legal, mas não vê o que não chega aos serviços. A vigilância popular vê o que os sistemas não veem, no momento em que acontece, mas permanece invisível para as instituições quando lhe faltam canais pactuados, tradução e retorno. Este protocolo articula as duas de modo que o território, por meio da Sala de Cooperação Social, tenha a primeira e a última palavra sobre o que se vigia, o que os dados significam e o que se exige dos serviços.</p>
         </div>
         <div class="commit" id="homeCommit"></div>
+      </div>
+
+      <div class="block" id="mapaProtocolo">
+        <div class="sec-head">
+          <span class="kicker">Visão de conjunto</span>
+          <h2>O protocolo em um mapa</h2>
+          <p class="lead">No centro, o ciclo que roda todo mês em torno da Sala de Cooperação Social. Ao redor, o que o sustenta: por que existe, com que instrumentos lê o território, que ferramentas usa e quem faz o quê. Clique ou toque em qualquer etapa para abrir a explicação e, dali, ir ao módulo correspondente.</p>
+          <div><button class="btn primary" type="button" id="mmTour">Percorrer o guia desde o início</button></div>
+        </div>
+        <div class="mm" id="mm">
+          <svg class="mm-wires" id="mmWires" aria-hidden="true"></svg>
+          <div class="mm-br" id="mmA"><h3>Por quê</h3><p class="mm-q">A finalidade e o que o protocolo entrega</p><ul id="mmLA"></ul></div>
+          <div class="mm-wheel">
+            <p class="mm-wt">Ciclo de Inteligência Territorial</p>
+            <svg viewBox="0 0 440 440" id="mmWheel" role="group" aria-label="Ciclo de cinco fases em torno da Sala de Cooperação Social"></svg>
+            <p class="mm-cap">Fases em sentido horário. A linha tracejada é o atalho do alerta crítico.</p>
+          </div>
+          <div class="mm-br" id="mmB"><h3>Com o quê</h3><p class="mm-q">Regras, instrumentos de leitura e o mapa</p><ul id="mmLB"></ul></div>
+          <div class="mm-br" id="mmC"><h3>Como</h3><p class="mm-q">Ferramentas que põem o ciclo em prática</p><ul id="mmLC"></ul></div>
+          <div class="mm-br" id="mmD"><h3>Quem e quando</h3><p class="mm-q">Papéis, ritmos, governança e implantação</p><ul id="mmLD"></ul></div>
+        </div>
       </div>
 
       <div class="block">
@@ -477,6 +500,11 @@
   </div>
 </footer>
 
+<dialog class="mm-dlg" id="mmDlg" aria-labelledby="mmT">
+  <div class="mm-dh"><span class="mm-k" id="mmK"></span><h2 id="mmT"></h2><button class="mm-x" type="button" id="mmX" aria-label="Fechar">×</button><p class="mm-lead" id="mmL"></p></div>
+  <div class="mm-db" id="mmB2"></div>
+  <div class="mm-df"><button class="btn ghost" type="button" id="mmP">← Anterior</button><a class="btn" id="mmGo" href="#inicio">Abrir o módulo</a><span class="mm-pos" id="mmN"></span><button class="btn primary" type="button" id="mmNx">Próxima →</button></div>
+</dialog>
 <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Figura ampliada">
   <div class="lb-bar"><span id="lbCap"></span><button class="lb-x" id="lbClose" type="button" aria-label="Fechar">×</button></div>
   <div class="lb-img"><img id="lbImg" alt=""></div>
